@@ -1,0 +1,66 @@
+@charset "UTF-8";
+
+
+/* HTML Styles */
+html {
+    background-color: #01579b;
+    
+}
+
+
+
+
+/* Body Styles */
+body {
+    background-color: gainsboro;
+    font-family: 'Times New Roman', Times, serif;
+    margin-left: auto;
+    margin-right: auto;
+    width: 60%;
+}
+
+/* Body Header Styles */
+body > header > img.logo {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+body > header > img {
+   display: block;
+   margin-left: auto;
+   margin-right: auto;
+   width: 70%;
+}
+
+/* Navigational Styles */
+nav.horizontal ul li {
+    background-color: goldenrod;
+    display: block;
+    float: left;
+    overflow: hidden;
+    text-align: center;
+    width:24%;
+}
+nav ul li:hover {
+    background-color:#CC6600 ;
+}
+nav.horizontal ul a:visited {
+    color: blueviolet;
+}
+
+
+
+/* Article Styles */
+h1 {
+    font-family:'Times New Roman', Times, serif
+}
+
+
+
+
+/* Footer Styles */
+footer {
+    text-align: center;
+    display: block;
+    background-color: darkgray;
+}

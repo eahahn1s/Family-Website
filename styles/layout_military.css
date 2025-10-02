@@ -1,0 +1,70 @@
+@charset "UTF-8";
+
+
+
+
+/* HTML Styles */
+
+
+
+
+
+/* Body Styles */
+body {
+    box-shadow:#000066 25px 0px 35px, #000066 -25px 0px 35px;
+}
+body {
+    border-left: 2px solid;
+    border-right: 2px solid;
+    border-style: groove;
+}
+
+
+
+
+
+/* Body Header Styles */
+body header h1 {
+    display: block;
+    text-align: center;
+    padding-left: 23px;
+}
+
+
+
+/* Figcaption */
+figcaption {
+    text-align: center;
+    font-size: medium;
+}
+
+
+
+
+/* Navigational Styles */
+
+
+
+
+/* Article Styles */
+article h1 {
+    display: block;
+    padding-left: 23%;
+}
+article img {
+    width: 20%;
+    height: auto;
+    transform:translate(700px, -150px) ;
+    max-width: 100%;
+}
+article p {
+    text-align: center;
+    padding-right: 50%;
+    padding-left: 10%;
+}
+
+
+/* Footer Styles */
+footer {
+    border: 2px ;
+}
